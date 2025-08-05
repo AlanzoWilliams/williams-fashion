@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Performance Runner",
+        "price": "1299",
+        "image": "images/shoe1.jpg"
+    },
+    {
+        "name": "Active T-Shirt",
+        "price": "499",
+        "image": "images/shirt1.jpg"
+    },
+    {
+        "name": "Urban Hoodie",
+        "price": "899",
+        "image": "images/hoodie1.jpg"
+    }
+]
